@@ -1,6 +1,8 @@
 # Stellar Blade Strategy Toolkit
 
-A Python helper for Stellar Blade players — tier lists, damage calculations, and boss strategy references.
+A small collection of links to community resources for Stellar Blade — tier lists, damage calculations, and boss strategy references.
+
+> **Note:** This repository does not contain any game data. All figures (weapon stats, tier rankings, etc.) are maintained by the community sites linked below. The scripts here only point to those resources.
 
 **Full guides and walkthroughs:** [https://stellarbladewiki.com](https://stellarbladewiki.com)
 

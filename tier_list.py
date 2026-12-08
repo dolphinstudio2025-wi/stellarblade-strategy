@@ -1,26 +1,19 @@
 #!/usr/bin/env python3
-"""Stellar Blade Exospine & Drone Upgrade Tier List"""
+"""Stellar Blade Exospine & Drone Upgrade reference — links to community data.
 
-TIERS = {
-    "exospines": {
-        "S": [" Crimson Rose", " Afghan Knight"],
-        "A": [" Wasteland", "Tetra"],
-        "B": [" Imperial", "Guardian"],
-        "C": [" Basic"],
-    },
-    "drone_upgrades": {
-        "S": [" Laser", "Missile", "Flamethrower"],
-        "A": [" Stun", "Shield"],
-        "B": [" Repair"],
-    },
+This script does NOT contain hardcoded tier rankings. Tier lists are
+maintained by the community; see the links below.
+"""
+
+SOURCES = {
+    "Tier list with builds": "https://stellarbladewiki.com/best-exospine-builds/",
+    "Full guides & strategy": "https://stellarbladewiki.com",
 }
 
-# For the full tier list with builds and strategy, see:
-# https://stellarbladewiki.com/best-exospine-builds/
-
 if __name__ == "__main__":
-    for category, tiers in TIERS.items():
-        print(f"\n=== {category.replace('_', ' ').title()} ===")
-        for tier, items in sorted(tiers.items()):
-            print(f"  {tier}: {', '.join(items)}")
-    print(f"\nFull guides: https://stellarbladewiki.com")
+    print("Stellar Blade Exospine & Drone Upgrade reference")
+    print("This tool references community-maintained tier lists.")
+    print("It does not ship its own rankings, so the data is never outdated.")
+    print()
+    for label, url in SOURCES.items():
+        print(f"  {label}: {url}")

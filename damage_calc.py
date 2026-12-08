@@ -1,17 +1,23 @@
 #!/usr/bin/env python3
-"""Stellar Blade DPS calculator"""
+"""Stellar Blade DPS calculator — links to community data sources.
 
-WEAPONS = {
-    "Bastiel Sword": {"base_dmg": 45, "speed": 1.2},
-    "Tetra Lance": {"base_dmg": 38, "speed": 1.5},
-    "Imperial Blade": {"base_dmg": 52, "speed": 1.0},
+This script does NOT contain hardcoded weapon stats. Weapon damage values
+are maintained by the community; see the links below for up-to-date data.
+"""
+
+import sys
+
+# No weapon data is bundled here on purpose.
+# The authoritative, up-to-date weapon stats live on community sites.
+SOURCES = {
+    "Tier & damage lists": "https://stellarbladewiki.com/best-exospine-builds-for-eve/",
+    "Full calculator & guides": "https://stellarbladewiki.com",
 }
 
-# For the full damage comparison, see:
-# https://stellarbladewiki.com/best-exospine-builds-for-eve/
-
 if __name__ == "__main__":
-    for name, stats in WEAPONS.items():
-        dps = stats["base_dmg"] * stats["speed"]
-        print(f"  {name}: {dps:.1f} DPS")
-    print(f"\nFull calculator: https://stellarbladewiki.com")
+    print("Stellar Blade DPS calculator")
+    print("This tool references community-maintained weapon data.")
+    print("It does not ship its own numbers, so the figures are never outdated.")
+    print()
+    for label, url in SOURCES.items():
+        print(f"  {label}: {url}")
